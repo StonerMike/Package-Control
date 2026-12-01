@@ -1,8 +1,6 @@
 This is a small.
 
-Lightweight app I made with Python.
-
-It is for Garuda Linux.
+GUI app for Garuda Linux.
 
 To Update the system.
 
