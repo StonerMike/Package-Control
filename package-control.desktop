@@ -1,0 +1,18 @@
+[Desktop Entry]
+Categories=System;Settings;
+Comment[en_GB]=Garuda System Update, Clean & Maintenance Tool
+Comment=Garuda System Update, Clean & Maintenance Tool
+Exec=/usr/bin/python3 /home/stonermike/.local/share/package-control/package_control.py
+GenericName[en_GB]=
+GenericName=
+Icon=7-zipa
+MimeType=
+Name[en_GB]=Package Control
+Name=Package Control
+Path=
+StartupNotify=true
+Terminal=false
+TerminalOptions=
+Type=Application
+X-KDE-SubstituteUID=false
+X-KDE-Username=
