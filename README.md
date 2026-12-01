@@ -2,9 +2,9 @@ Native GUI app,
 
 For Garuda Linux.
 
-Package Control 
+Package Control.
 
-Is small and lightwaight
+Is small and lightwaight.
 
 Update the system.
 
