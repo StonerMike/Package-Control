@@ -8,12 +8,12 @@ To Update the system.
 
 And run maintenance tasks. 
 
-the pre installed.
+The pre installed.
 
 Garuda Toolbox kept breaking. 
 
 So i replaced it. 
 
-I will post more simular app
+I will post more simular apps
 
-like this soon !!  
+Like this soon !!  
