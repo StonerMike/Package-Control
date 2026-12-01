@@ -1,8 +1,10 @@
-This is a small.
+Native GUI app, 
 
-GUI app for Garuda Linux.
+For Garuda Linux.
 
-To Update the system.
+Its Small and lightwaight
+
+Update the system.
 
 And run maintenance tasks. 
 
