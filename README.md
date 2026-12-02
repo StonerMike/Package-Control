@@ -46,13 +46,11 @@ Follow these instuctions:
 • 🧹 Monthly: Storage & Hygiene (2 mins)
 
 	1. Run Fast Clean (Keep 2 Versions) to reclaim gigabytes of drive space while keeping a safe local fallback for downgrades.
-  
 	2. Run Clean AUR Build Cache Only if you install a lot of large AUR packages (like custom kernels or -git apps).
 
 • 🩺 Every Few Months (or Before Big Upgrades): Deep Maintenance
 
 	1. Run Garuda Health Check to verify no background services have failed and your Btrfs drive has plenty of free metadata space.
-	
 	2. Run Full Clean only after you have booted into your updated system and confirmed everything works properly.
 
 • 🚨 Emergency Only: When Updates Fail
