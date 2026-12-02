@@ -52,6 +52,7 @@ Follow these instuctions:
 • 🩺 Every Few Months (or Before Big Upgrades): Deep Maintenance
 
 	1. Run Garuda Health Check to verify no background services have failed and your Btrfs drive has plenty of free metadata space.
+	
 	2. Run Full Clean only after you have booted into your updated system and confirmed everything works properly.
 
 • 🚨 Emergency Only: When Updates Fail
