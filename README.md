@@ -22,6 +22,23 @@ Like this soon !!
 
 ------------------------------------------------------------------------------------------------------
 
+To Use Package Control 
+
+Without A password prompt
+
+Run This Command In
+
+Your Terminal To Create 
+
+A Sudoers Rule:
+
+bash
+
+echo "$USER ALL=(ALL) NOPASSWD: /usr/bin/pacman, /usr/bin/paru, /usr/bin/garuda-health, /usr/bin/paccache, /usr/bin/journalctl" | sudo tee /etc/sudoers.d/package-control
+sudo chmod 0440 /etc/sudoers.d/package-control
+
+------------------------------------------------------------------------------------------------------
+
 Package Control Breakdown:
 
 🛡️ Garuda Maintenance, 
