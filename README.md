@@ -22,15 +22,17 @@ Like this soon !!
 
 ------------------------------------------------------------------------------------------------------
 
-To Use Package Control 
+To use package control 
 
-Without A password prompt
+Without a password prompt
 
-Run This Command In
+Run this command in
 
-Your Terminal To Create 
+Your terminal 
 
-A Sudoers Rule:
+To create 
+
+A sudoers rule:
 
 bash
 
