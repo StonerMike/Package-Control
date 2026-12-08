@@ -2,7 +2,7 @@ Native GUI app,
 
 For Garuda Linux.
 
-Small and lightwaight.
+lightwaight Python app.
 
 Update the system.
 
